@@ -1,0 +1,53 @@
+{
+  "name": "Character Heroes Pack",
+  "pack": "character-heroes",
+  "frame_size": 16,
+  "columns": 4,
+  "rows": 4,
+  "count": 16,
+  "sheet": "heroes-sheet.png",
+  "palette": {
+    "outline": "#1d1f2a",
+    "skin": "#f0c8a0",
+    "steel": "#9aa3b0",
+    "slate": "#5a6272",
+    "brown": "#8a5a34",
+    "dark": "#5c3a21",
+    "red": "#d84a3a",
+    "navy": "#2b3a67",
+    "green": "#3fa35a",
+    "yellow": "#f2c94c",
+    "purple": "#7a4ab8",
+    "white": "#f4f6fa"
+  },
+  "heroes": [
+    "knight",
+    "archer",
+    "mage",
+    "rogue"
+  ],
+  "frames_per_hero": [
+    "idle-1",
+    "idle-2",
+    "walk-1",
+    "walk-2"
+  ],
+  "frame_names": [
+    "knight-idle-1",
+    "knight-idle-2",
+    "knight-walk-1",
+    "knight-walk-2",
+    "archer-idle-1",
+    "archer-idle-2",
+    "archer-walk-1",
+    "archer-walk-2",
+    "mage-idle-1",
+    "mage-idle-2",
+    "mage-walk-1",
+    "mage-walk-2",
+    "rogue-idle-1",
+    "rogue-idle-2",
+    "rogue-walk-1",
+    "rogue-walk-2"
+  ]
+}
