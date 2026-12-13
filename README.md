@@ -1,6 +1,8 @@
 Character Heroes Pack
 4 original 16x16 heroes (knight, archer, mage, rogue), each with idle-1, idle-2, walk-1, walk-2 frames. Drawn in code (CC0). Palette: 12 colours, shared by every frame.
 
+Full pack on Ko-fi: https://ko-fi.com/s/bd96672376
+
 Files:
 - frames/: 16px PNG per frame (16 files)
 - frames_x4/: 64px PNG per frame (nearest neighbour)
